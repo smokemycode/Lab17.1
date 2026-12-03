@@ -14,3 +14,12 @@
 - **Pipeline flow:** code → commit/push → build → test → release → deploy → monitor
 - **Takeaway:** automation means faster releases + better code quality.
 - 👉 one thing that stood out to me: I can use github actions to automate finding a small problem early before it becomes a big problem.
+
+## 🎥 Video 2: CI/CD Tutorial using GitHub Actions
+- **GitHub Actions** = GitHub's built-in robot that runs tasks when something happens in your repo.
+- **Workflow** = the recipe file, written in **YAML**, saved in `.github/workflows/`.
+- **Trigger (`on:`)** = what starts it, like `push` to `main` or a pull request.
+- **Job** = a group of steps that runs on a **runner** (a fresh virtual computer, like `ubuntu-latest`).
+- **Steps** = the actual commands: check out the code → set up Node → `npm install` → `npm test` → deploy.
+- **Result:** ✅ green check on the commit if everything passed, ❌ red X if something failed, so you know before it reaches users.
+- **Secrets** = passwords and API keys stored safely in repo settings, never in the code.
