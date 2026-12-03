@@ -1,0 +1,4 @@
+# Reflection — Lab 17.1 CI/CD Pipelines Analysis
+
+## 1. The "Why": Value of CI/CD
+The biggest business reason is **reliability without slowing down**. When releases are done by hand, one skipped step can take the whole app down, like the outage in our team's story. A CI/CD pipeline runs the same steps the same way every time, so mistakes get caught before customers ever see them. That means the team spends less time fixing emergencies and more time building features, and users get updates faster with fewer bugs. This matters to me as a developer because we are able to showcase our skills in multiple ways that are not just seen by the clients and customers, as well as knowing that a step was not missed when it came to the app we are deploying.
