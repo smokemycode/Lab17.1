@@ -5,3 +5,9 @@ The biggest business reason is **reliability without slowing down**. When releas
 
 ## 2. The "How": CI vs. CD
 **Continuous Integration (CI)** means every time a developer pushes code, it's automatically merged, built, and tested, so problems show up right away instead of piling up. **Continuous Deployment (CD)** picks up where CI stops: once the code passes all the tests, it's automatically released to users with no one doing it by hand. The handoff point is **"the tests passed."** CI answers "does this code work?" and CD answers "now ship it."
+
+## 3. Tool Comparison
+I'd recommend **GitHub Actions** for a small, budget-conscious startup already on GitHub.
+- **It's built right into GitHub**, so setup is quick. You just add a workflow file in `.github/workflows` and you don't need a separate server.
+- **The free tier is generous** (2,000 Linux minutes a month), which matters on a tight budget. GitLab CI's free tier is only 400 minutes, and Jenkins has no license fee but costs money in servers and DevOps time.
+- **Bonus:** it has a big marketplace of ready-made actions and built-in encrypted secrets, so a small team doesn't have to build everything from scratch. The article also says GitLab can feel overwhelming for small projects, and Jenkins is high-maintenance.
