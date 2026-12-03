@@ -11,3 +11,6 @@ I'd recommend **GitHub Actions** for a small, budget-conscious startup already o
 - **It's built right into GitHub**, so setup is quick. You just add a workflow file in `.github/workflows` and you don't need a separate server.
 - **The free tier is generous** (2,000 Linux minutes a month), which matters on a tight budget. GitLab CI's free tier is only 400 minutes, and Jenkins has no license fee but costs money in servers and DevOps time.
 - **Bonus:** it has a big marketplace of ready-made actions and built-in encrypted secrets, so a small team doesn't have to build everything from scratch. The article also says GitLab can feel overwhelming for small projects, and Jenkins is high-maintenance.
+
+## 4. Flexibility vs. Simplicity
+Picture a **bank or hospital** with old systems that run on its own servers (on-prem), where security rules say code can't be built on someone else's cloud. Their release process also has unusual steps, like a custom database migration tool and a sign-off from a compliance team. GitHub Actions is made for cloud-hosted, GitHub-based work, so it's a weak fit. Jenkins can run entirely on their own machines, connect to legacy systems through its huge plugin library (3,000+), and be scripted to do exactly the steps they need. It costs more to maintain, but they already have a DevOps team, and the control is worth it.
